@@ -1,0 +1,5 @@
+{
+  "label": "ILLUSTRATIVE sample G-Sec par curve - NOT market data",
+  "tenors_years": [0.5, 1, 2, 3, 5, 7, 10, 15, 20, 30],
+  "par_yields_pct": [6.45, 6.50, 6.55, 6.60, 6.70, 6.80, 6.90, 7.05, 7.10, 7.12]
+}

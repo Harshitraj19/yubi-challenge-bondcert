@@ -1,0 +1,21 @@
+name: ci
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.13" }
+      - run: pip install --require-hashes --no-deps -r requirements-dev.lock
+      - run: ruff check src tests
+      - run: mypy src
+      - run: python -m pytest --cov=bondcert --cov-fail-under=90
+        env: { HYPOTHESIS_PROFILE: ci }
+      - run: PYTHONPATH=src python -m bondcert audit -n 2000
+  docker:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: docker build --target test .
+      - run: docker build --target runtime -t bondcert .

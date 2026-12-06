@@ -1,0 +1,56 @@
+[build-system]
+requires = ["setuptools==80.9.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bondcert"
+version = "1.0.0"
+description = "BondCert: a high-precision bond pricing engine whose every price carries a verifiable certificate"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "numpy==2.5.5",
+    "mpmath==1.4.1",
+    "fastapi==0.165.2",
+    "uvicorn==0.55.0",
+    "pydantic==2.14.4",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+bondcert = ["data/*.json", "static/*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src", "tests"]
+addopts = "-q -p no:cacheprovider"
+markers = [
+    "slow: long-running statistical tests",
+]
+
+[tool.ruff]
+line-length = 110
+target-version = "py312"
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM"]
+ignore = ["E501", "B008", "SIM108", "UP042"]
+
+[tool.mypy]
+python_version = "3.12"
+strict = true
+ignore_missing_imports = true
+files = ["src/bondcert"]
+disallow_untyped_decorators = false
+warn_unused_ignores = false
+
+[tool.coverage.run]
+source = ["bondcert"]
+branch = true
+
+[tool.coverage.report]
+show_missing = false
+skip_covered = false

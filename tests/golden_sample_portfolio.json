@@ -1,0 +1,170 @@
+{
+ "SAMPLE0001": {
+  "certificate_id": "BC-D1BCD7EC51A31603",
+  "input_sha256": "66bf4f2f0e60ec2035c1fe11c2b7bbb4fc913f24115282653e2c7f3da0502874",
+  "prices": {
+   "accrued_amount": "2103.42",
+   "accrued_per100": "2.1034",
+   "clean_amount": "100258.82",
+   "clean_per100": "100.2588",
+   "currency": "INR",
+   "dirty_amount": "102362.25",
+   "dirty_per100": "102.3622"
+  },
+  "result_sha256": "b38ec085fc96dfa12161272d7b8a1a3f880fd03b56b8275f8ee68977880c4fca"
+ },
+ "SAMPLE0002": {
+  "certificate_id": "BC-97395781D41DAC05",
+  "input_sha256": "bd93749bf5a434e01afcf56c08f5485171c3dca4313678180a0bfda610f912e7",
+  "prices": {
+   "accrued_amount": "2.25",
+   "accrued_per100": "2.2537",
+   "clean_amount": "100.67",
+   "clean_per100": "100.6691",
+   "currency": "INR",
+   "dirty_amount": "102.92",
+   "dirty_per100": "102.9229"
+  },
+  "result_sha256": "2d2e3d2b455a53ae9a54bdc898014e5ff7dffcb0f02c58607cad1a4b10f4769f"
+ },
+ "SAMPLE0003": {
+  "certificate_id": "BC-C270FCD19E4C63E1",
+  "input_sha256": "9ca3207951a77d22509c0599169771e813668e5ec94a9e01646373165e549358",
+  "prices": {
+   "accrued_amount": "0.00",
+   "accrued_per100": "0.0000",
+   "clean_amount": "77833.99",
+   "clean_per100": "77.8340",
+   "currency": "INR",
+   "dirty_amount": "77833.99",
+   "dirty_per100": "77.8340"
+  },
+  "result_sha256": "264039b661b2bef7b50c9b0c19103fa572510b263df840e1bf0ec89c7bea3969"
+ },
+ "SAMPLE0004": {
+  "certificate_id": "BC-9597CC7709C6385F",
+  "input_sha256": "d97c291b1d716e0e26b6afb0fa650aab460bc65c2f4dd70d183361c4769e17f9",
+  "prices": {
+   "accrued_amount": "3726.03",
+   "accrued_per100": "3.7260",
+   "clean_amount": "100338.19",
+   "clean_per100": "100.3382",
+   "currency": "INR",
+   "dirty_amount": "104064.22",
+   "dirty_per100": "104.0642"
+  },
+  "result_sha256": "912c887815db4710d413227306025b836185ac1cd9539cdeb55f177d0423113b"
+ },
+ "SAMPLE0005": {
+  "certificate_id": "BC-A5F4789ADDC6D60F",
+  "input_sha256": "5fe048775aec32e20fddf3da4b26dd5296ac31365f4d3dff129f8b8a56d14508",
+  "prices": {
+   "accrued_amount": "166.67",
+   "accrued_per100": "0.1667",
+   "clean_amount": "99387.73",
+   "clean_per100": "99.3877",
+   "currency": "INR",
+   "dirty_amount": "99554.39",
+   "dirty_per100": "99.5544"
+  },
+  "result_sha256": "f942f8c93db51ee9aafe27b54e2d0e35ef4391ff00e2e30778ab513249e1e4eb"
+ },
+ "SAMPLE0006": {
+  "certificate_id": "BC-B171706E7BDAA1CF",
+  "input_sha256": "7d2ab4b5194787309020498cbe2114388d6d18b26b25613f0d61f0bf8b3fa425",
+  "prices": {
+   "accrued_amount": "1589.04",
+   "accrued_per100": "1.5890",
+   "clean_amount": "101360.35",
+   "clean_per100": "101.3603",
+   "currency": "INR",
+   "dirty_amount": "102949.39",
+   "dirty_per100": "102.9494"
+  },
+  "result_sha256": "71e4bedf3f1f9e01435eb4c9c3e91a00fd17da779657022f53fa2e0c9d58b5c1"
+ },
+ "SAMPLE0007": {
+  "certificate_id": "BC-B9500F34CE626A8F",
+  "input_sha256": "5e9cbcd5ec6a1d1ec05ac9107388b26381cbafb6be4e61715bf722aef2b792dd",
+  "prices": {
+   "accrued_amount": "3154.89",
+   "accrued_per100": "3.1549",
+   "clean_amount": "100166.12",
+   "clean_per100": "100.1661",
+   "currency": "INR",
+   "dirty_amount": "103321.01",
+   "dirty_per100": "103.3210"
+  },
+  "result_sha256": "5bc599e1d773b9c92baafe8a80a1acdafdf161f151b8b58cb22741094b95fab3"
+ },
+ "SAMPLE0008": {
+  "certificate_id": "BC-6DFB09567AE43D7F",
+  "input_sha256": "902345d5503512f0d1d035da22c08f707ddf190efd4029db44f84c32348ae654",
+  "prices": {
+   "accrued_amount": "4138.36",
+   "accrued_per100": "4.1384",
+   "clean_amount": "100405.44",
+   "clean_per100": "100.4054",
+   "currency": "INR",
+   "dirty_amount": "104543.80",
+   "dirty_per100": "104.5438"
+  },
+  "result_sha256": "72758c62ea0480471b161a632d1b5806391a6f54a64070512df2817e9fb0dc83"
+ },
+ "SAMPLE0009": {
+  "certificate_id": "BC-289A2004773E3968",
+  "input_sha256": "76721842f4c02ee48bee062064421b01243a2cc9b6a115d8e78be3ef937e5f1f",
+  "prices": {
+   "accrued_amount": "739.73",
+   "accrued_per100": "0.7397",
+   "clean_amount": "99459.88",
+   "clean_per100": "99.4599",
+   "currency": "INR",
+   "dirty_amount": "100199.60",
+   "dirty_per100": "100.1996"
+  },
+  "result_sha256": "39192d4b3be05f35c26a411eaa9391aaf17069e9b4e57eaf964404c429e8223a"
+ },
+ "SAMPLE0010": {
+  "certificate_id": "BC-D7601E51FF443013",
+  "input_sha256": "1e5105a5478e364f59ebdef7887e4773d5f742db6e2d899d81a7f8bf6b2e7444",
+  "prices": {
+   "accrued_amount": "-369.86",
+   "accrued_per100": "-0.3699",
+   "clean_amount": "100531.44",
+   "clean_per100": "100.5314",
+   "currency": "INR",
+   "dirty_amount": "100161.58",
+   "dirty_per100": "100.1616"
+  },
+  "result_sha256": "f6400a366a92a00d1822186d7a00ac31f016c722bd81ac9d96dc9366d6c4d273"
+ },
+ "SAMPLE0011": {
+  "certificate_id": "BC-2D11FD593E862D52",
+  "input_sha256": "006246a18105088b7f08501355d139fe2fca2dba145d4c3e3057a6c5c59e7f3e",
+  "prices": {
+   "accrued_amount": "4407.53",
+   "accrued_per100": "4.4075",
+   "clean_amount": "100483.18",
+   "clean_per100": "100.4832",
+   "currency": "INR",
+   "dirty_amount": "104890.71",
+   "dirty_per100": "104.8907"
+  },
+  "result_sha256": "c76ae90e923e79a3506d068e7bb25952d98aa4692b56f72ef79be8b9a56b1bcc"
+ },
+ "SAMPLE0012": {
+  "certificate_id": "BC-DBB11C7CA3A8633B",
+  "input_sha256": "7dd250a4a16f5cadf6572c18e8ccff3f6730d1e8f9b14cfaaa70d3e1802969a2",
+  "prices": {
+   "accrued_amount": "1869.86",
+   "accrued_per100": "1.8699",
+   "clean_amount": "99729.35",
+   "clean_per100": "99.7293",
+   "currency": "INR",
+   "dirty_amount": "101599.21",
+   "dirty_per100": "101.5992"
+  },
+  "result_sha256": "90bfeabafbbeee518d22f0dc01ecf5e36418a90142d07f9414339411a1d0d487"
+ }
+}

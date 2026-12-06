@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BondCert — bond prices you can verify</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><path d="M16 2 4 7v8c0 8 5 13 12 15 7-2 12-7 12-15V7z" fill="none" stroke="currentColor" stroke-width="2"/><path d="m10 16 4 4 8-9" fill="none" stroke="currentColor" stroke-width="2.4"/></svg>
+    <div><h1>BondCert</h1><p>Every price ships with a proof of its own rounding.</p></div>
+  </div>
+  <div class="chips">
+    <span class="chip" id="chip-engine">engine …</span>
+    <span class="chip" id="chip-latency">— ms</span>
+    <span class="chip ok" id="chip-audit">audit not run</span>
+  </div>
+</header>
+
+<main class="layout">
+  <aside class="panel controls">
+    <h2>Instrument</h2>
+    <label>Sample bond <select id="sel-bond"></select></label>
+    <label>Yield (% p.a.) <input id="in-yield" inputmode="decimal" autocomplete="off"></label>
+    <input id="rng-yield" type="range" min="0" max="30" step="0.01" aria-label="yield slider">
+    <label>Settlement <input id="in-settle" type="date"></label>
+    <label>Rounding digits (amount) <select id="sel-dp"><option>2</option><option>0</option><option>4</option><option>6</option><option>10</option><option>20</option></select></label>
+    <div class="row">
+      <button id="btn-price" class="primary">Price &amp; certify</button>
+      <button id="btn-solve">Yield from clean price</button>
+    </div>
+    <label>Clean price per 100 <input id="in-clean" inputmode="decimal" placeholder="e.g. 98.50"></label>
+    <div id="msg" class="msg" role="status"></div>
+    <details><summary>Request JSON (editable)</summary>
+      <textarea id="ta-req" spellcheck="false" rows="14"></textarea>
+      <button id="btn-json">Apply JSON</button>
+    </details>
+  </aside>
+
+  <section class="stack">
+    <article class="panel cert" id="cert">
+      <div class="cert-head"><h2>Certified result</h2><span class="tier" id="tier">—</span></div>
+      <div class="prices">
+        <div><small>Dirty</small><b id="p-dirty">—</b></div>
+        <div><small>Accrued</small><b id="p-acc">—</b></div>
+        <div class="hero"><small>Clean</small><b id="p-clean">—</b></div>
+      </div>
+      <div class="per100"><span>per 100: dirty <code id="q-dirty">—</code></span><span>clean <code id="q-clean">—</code></span><span>accrued <code id="q-acc">—</code></span></div>
+      <dl class="facts" id="facts"></dl>
+      <div class="hashes">
+        <div><small>certificate</small><code id="h-id">—</code></div>
+        <div><small>input sha-256</small><code id="h-in">—</code></div>
+        <div><small>result sha-256</small><code id="h-out">—</code></div>
+        <div><small>independent oracle (80-digit)</small><code id="h-oracle">—</code></div>
+      </div>
+      <p class="why" id="tier-why"></p>
+    </article>
+
+    <article class="panel"><div class="ph"><h2>Price–yield: drag the marker</h2><span class="hint">straight line = duration only · curve = duration + convexity</span></div>
+      <svg id="svg-py" class="chart" viewBox="0 0 760 300" role="img" aria-label="price versus yield"></svg>
+      <div class="legend" id="lg-py"></div>
+    </article>
+
+    <article class="panel"><div class="ph"><h2>Cash-flow waterfall</h2><span class="hint">present values stacking to the dirty price · hatched = paid on a shifted business day</span></div>
+      <svg id="svg-wf" class="chart" viewBox="0 0 760 260" role="img" aria-label="cash-flow waterfall"></svg>
+    </article>
+
+    <article class="panel"><div class="ph"><h2>Price time machine</h2><span class="hint">clean stays flat, dirty saws up and drops at each coupon · dotted = record date · ◆ = holiday shift</span></div>
+      <svg id="svg-tm" class="chart" viewBox="0 0 760 280" role="img" aria-label="price over time"></svg>
+    </article>
+
+    <article class="panel"><div class="ph"><h2>Demand &amp; price elasticity</h2><span class="hint">synthetic order book · log-log fit · 95% bootstrap CI</span></div>
+      <div id="dm-stats" class="stats"></div>
+      <svg id="svg-dm" class="chart" viewBox="0 0 760 280" role="img" aria-label="demand curve"></svg>
+    </article>
+
+    <article class="panel"><div class="ph"><h2>Constraint Lab</h2><span class="hint">change one rule, see exactly what moves (RFC 7396 merge patch)</span></div>
+      <div class="presets" id="presets"></div>
+      <textarea id="ta-patch" spellcheck="false" rows="4">{"terms": {"day_count": "ACT_365F"}}</textarea>
+      <button id="btn-lab" class="primary">Re-price with patch</button>
+      <div id="lab-out"></div>
+    </article>
+
+    <article class="panel"><div class="ph"><h2>Live self-audit &amp; benchmark</h2><span class="hint">random bonds priced two independent ways; any disagreement fails loudly</span></div>
+      <div class="row"><button id="btn-audit" class="primary">Run audit (400 bonds)</button><button id="btn-bench">Quick benchmark</button></div>
+      <div id="score" class="stats"></div>
+    </article>
+  </section>
+</main>
+<footer>BondCert · verifiable pricing · Harshit Raj · VIT × Yubi Engineering Campus Challenge</footer>
+<script src="/static/app.js" defer></script>
+</body>
+</html>

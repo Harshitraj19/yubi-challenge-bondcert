@@ -1,0 +1,8 @@
+-r requirements.in
+pytest
+pytest-cov
+hypothesis
+httpx
+ruff
+mypy
+QuantLib

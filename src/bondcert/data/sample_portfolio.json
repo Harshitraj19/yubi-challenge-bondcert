@@ -1,0 +1,114 @@
+[
+  {
+    "terms": {
+      "name": "Sample NCD 9.25% 2029 (SEBI Act/Act, semi-annual)", "isin": "SAMPLE0001", "face_value": "100000",
+      "issue_date": "2024-03-15", "maturity_date": "2029-03-15",
+      "coupon": {"type": "fixed", "rate_pct": "9.25"}, "frequency": 2,
+      "day_count": "ACT_ACT_SEBI", "business_day": "SEBI", "calendar": "IN_SAMPLE_FIXED"
+    },
+    "settlement": "2026-12-07", "yield_pct": "9.10"
+  },
+  {
+    "terms": {
+      "name": "Sample G-Sec style 7.18% 2033 (30/360)", "isin": "SAMPLE0002", "face_value": "100",
+      "issue_date": "2023-08-14", "maturity_date": "2033-08-14",
+      "coupon": {"type": "fixed", "rate_pct": "7.18"}, "frequency": 2,
+      "day_count": "THIRTY_360_US", "business_day": "FOLLOWING", "calendar": "IN_SAMPLE_FIXED"
+    },
+    "settlement": "2026-12-07", "yield_pct": "7.05"
+  },
+  {
+    "terms": {
+      "name": "Sample zero-coupon 2030", "isin": "SAMPLE0003", "face_value": "100000",
+      "issue_date": "2025-01-15", "maturity_date": "2030-01-15",
+      "coupon": {"type": "zero"}, "frequency": 1,
+      "day_count": "ACT_365F", "business_day": "SEBI", "calendar": "IN_SAMPLE_FIXED"
+    },
+    "settlement": "2026-12-07", "yield_pct": "8.40"
+  },
+  {
+    "terms": {
+      "name": "Sample step-up 8.50% to 9.50%", "isin": "SAMPLE0004", "face_value": "100000",
+      "issue_date": "2025-06-30", "maturity_date": "2030-06-30",
+      "coupon": {"type": "step_up", "steps": [
+        {"from": "2025-06-30", "rate_pct": "8.50"}, {"from": "2027-06-30", "rate_pct": "9.50"}]},
+      "frequency": 2, "day_count": "ACT_ACT_SEBI", "business_day": "SEBI", "calendar": "IN_SAMPLE_FIXED"
+    },
+    "settlement": "2026-12-07", "yield_pct": "9.20"
+  },
+  {
+    "terms": {
+      "name": "Sample amortising quarterly (25% + 25%)", "isin": "SAMPLE0005", "face_value": "100000",
+      "issue_date": "2025-09-01", "maturity_date": "2029-09-01",
+      "coupon": {"type": "fixed", "rate_pct": "10.00"}, "frequency": 4,
+      "amortization": [
+        {"date": "2027-09-01", "pct_of_face": "25"}, {"date": "2028-09-01", "pct_of_face": "25"}],
+      "day_count": "ACT_ACT_ICMA", "business_day": "FOLLOWING", "calendar": "WEEKENDS_ONLY"
+    },
+    "settlement": "2026-12-07", "yield_pct": "10.35"
+  },
+  {
+    "terms": {
+      "name": "Sample callable 10% 2031 (call 2028-04-10 at 102)", "isin": "SAMPLE0006", "face_value": "100000",
+      "issue_date": "2024-04-10", "maturity_date": "2031-04-10",
+      "coupon": {"type": "fixed", "rate_pct": "10.00"}, "frequency": 2,
+      "calls": [{"date": "2028-04-10", "price_pct": "102"}],
+      "day_count": "ACT_ACT_SEBI", "business_day": "SEBI", "calendar": "IN_SAMPLE_FIXED"
+    },
+    "settlement": "2026-12-07", "yield_pct": "9.60"
+  },
+  {
+    "terms": {
+      "name": "Sample long first coupon", "isin": "SAMPLE0007", "face_value": "100000",
+      "issue_date": "2026-01-10", "maturity_date": "2031-07-31", "first_coupon_date": "2026-07-31",
+      "coupon": {"type": "fixed", "rate_pct": "9.00"}, "frequency": 2, "eom": true,
+      "day_count": "ACT_ACT_ICMA", "business_day": "FOLLOWING", "calendar": "WEEKENDS_ONLY"
+    },
+    "settlement": "2026-12-07", "yield_pct": "8.95"
+  },
+  {
+    "terms": {
+      "name": "Sample leap-year exposure (29 Feb 2028)", "isin": "SAMPLE0008", "face_value": "100000",
+      "issue_date": "2025-07-01", "maturity_date": "2029-07-01",
+      "coupon": {"type": "fixed", "rate_pct": "9.50"}, "frequency": 2,
+      "day_count": "ACT_ACT_SEBI", "business_day": "SEBI", "calendar": "IN_SAMPLE_FIXED"
+    },
+    "settlement": "2026-12-07", "yield_pct": "9.30"
+  },
+  {
+    "terms": {
+      "name": "Sample monthly-pay 10% 2029", "isin": "SAMPLE0009", "face_value": "100000",
+      "issue_date": "2026-06-10", "maturity_date": "2029-06-10",
+      "coupon": {"type": "fixed", "rate_pct": "10.00"}, "frequency": 12,
+      "day_count": "ACT_365F", "business_day": "FOLLOWING", "calendar": "IN_SAMPLE_FIXED"
+    },
+    "settlement": "2026-12-07", "yield_pct": "10.25"
+  },
+  {
+    "terms": {
+      "name": "Sample ex-coupon window (15-day record date)", "isin": "SAMPLE0010", "face_value": "100000",
+      "issue_date": "2025-01-15", "maturity_date": "2030-01-15", "ex_coupon_days": 15,
+      "coupon": {"type": "fixed", "rate_pct": "9.00"}, "frequency": 2,
+      "day_count": "ACT_ACT_SEBI", "business_day": "SEBI", "calendar": "IN_SAMPLE_FIXED"
+    },
+    "settlement": "2026-12-31", "yield_pct": "8.80"
+  },
+  {
+    "terms": {
+      "name": "Sample coupon on a holiday (25 Dec)", "isin": "SAMPLE0011", "face_value": "100000",
+      "issue_date": "2025-06-25", "maturity_date": "2030-12-25",
+      "coupon": {"type": "fixed", "rate_pct": "9.75"}, "frequency": 2,
+      "day_count": "ACT_ACT_SEBI", "business_day": "SEBI", "calendar": "IN_SAMPLE_FIXED"
+    },
+    "settlement": "2026-12-07", "yield_pct": "9.60"
+  },
+  {
+    "terms": {
+      "name": "Sample semi-annual coupons, annual-effective yield", "isin": "SAMPLE0012", "face_value": "100000",
+      "issue_date": "2025-03-20", "maturity_date": "2032-03-20",
+      "coupon": {"type": "fixed", "rate_pct": "8.75"}, "frequency": 2,
+      "day_count": "ACT_ACT_SEBI", "business_day": "SEBI", "calendar": "IN_SAMPLE_FIXED"
+    },
+    "settlement": "2026-12-07", "yield_pct": "9.00", "compounding": 1
+  }
+]
