@@ -1,8 +1,8 @@
 **Submission Header:** Problem 1 – High-Precision Bond Pricing Engine (BondCert)
 **Candidate Name:** Harshit Raj
 **Institution & Roll Identifier:** VIT Vellore | 23BCE0190
-**GitHub Repository Link:** `<REPO_URL>`
-**Target Commit Hash:** `<COMMIT_SHA>`
+**GitHub Repository Link:** https://github.com/Harshitraj19/yubi-challenge-bondcert
+**Target Commit Hash:** `5be7879534f6648e5fe4c0046add172ef1b00431`
 
 ## 1. Problem Definition
 Price NCD / G-Sec style bonds from a yield (and yields from a price) under real term-sheet and SEBI conventions, rounded to the paisa, at high throughput. The formula is easy; being *provably* right at the last digit is hard. Float drift near a rounding boundary, ambiguous day-count and holiday rules, and silently accepted bad input are the real failure modes. "Close" is a defect.
